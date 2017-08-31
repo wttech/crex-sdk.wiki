@@ -85,7 +85,30 @@ $ ce export content/default/en-gb/brand -x /packages -f etc
 ```
 ## Import
 ### Basic usage
+Basic import command takes `.zip` file and uploads and installs it to AEM instance
+```
+$ ce import [path_to_zip]
+```
+**Example**
+```
+$ ce import theme-content-default-en-gb-brand.zip
+```
 ### Compressing
+By providing option `-x` specific directories can be compressed and uploaded as a package.
+```
+$ ce import -x <directories>
+```
+**Example**
+```
+$ ce import -x content,etc
+```
 ### Inspecting
-
+When option `-x` is used instead of immediately installing package, it will be uploaded in inspect mode, which means no changes will be applied, consider it as a dry run.
+```
+$ ce import [path_to_zip] -i
+```
+**Example**
+```
+$ ce import -x etc -i 
+```
 
