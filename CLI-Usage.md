@@ -65,7 +65,7 @@ $ ce export <path_to_content>
 ```
 $ ce export content/default/en-gb/brand
 ```
-### Extracting
+### Extracting - `-x`
 When option `-x` is provided package will be extracted. By default package is extracted to the current working directory, however this can be changed by passing `path` as a parameter. After extraction `.zip` is deleted.
 ```
 $ ce export <path_to_content> -x [path]
@@ -74,7 +74,7 @@ $ ce export <path_to_content> -x [path]
 ```
 $ ce export content/default/en-gb/brand -x /packages
 ```
-### Filtering specific directories
+### Filtering specific directories - `-f`
 When package is extracted by default of the encountered paths are overwritten. There is no way of changing that behaviour, however by providing option `-f` we could limit folders that will be extracted from the package. Filters can be comma separated list of directories.
 ```
 $ ce export <path_to_content> -x [path] -f <paths>
@@ -93,22 +93,22 @@ $ ce import [path_to_zip]
 ```
 $ ce import theme-content-default-en-gb-brand.zip
 ```
-### Compressing
-By providing option `-x` specific directories can be compressed and uploaded as a package.
+### Compressing - `-c`
+By providing option `-c` specific directories can be compressed and uploaded as a package.
 ```
-$ ce import -x <directories>
+$ ce import -c <directories>
 ```
 **Example**
 ```
-$ ce import -x content,etc
+$ ce import -c content,etc
 ```
-### Inspecting
-When option `-x` is used instead of immediately installing package, it will be uploaded in inspect mode, which means no changes will be applied, consider it as a dry run.
+### Inspecting - `-i`
+When option `-i` is used instead of immediately installing package, it will be uploaded in inspect mode, which means no changes will be applied, consider it as a dry run.
 ```
 $ ce import [path_to_zip] -i
 ```
 **Example**
 ```
-$ ce import -x etc -i 
+$ ce import -c etc -i 
 ```
 
