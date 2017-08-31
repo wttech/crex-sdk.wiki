@@ -7,6 +7,7 @@ Parameter `-t` can be used to pass environment string
 $ ce export content/default/en-gb/brand -t admin:admin@localhost:4502
 ```
 ### AuthFile
+When file named `auth.json` is created in the working directory of the CLI it will be used for the environment configuration
 `auth.json`
 ```
 {
