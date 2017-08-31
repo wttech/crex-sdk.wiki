@@ -12,13 +12,16 @@ npm install crex -g
 When no additional configuration provided/any paramters passed CLI will use `localhost:4502` with credentials `admin`/`admin` as default environment.
 ### Import/Export from target environment
 Option `-t` can be used to pass environment string
+
 **Example:**
 ```
 $ ce export content/default/en-gb/brand -t admin:admin@localhost:4502
 ```
 ### AuthFile
 When file named `auth.json` is created in the working directory of the CLI it will be used for the environment configuration in all the export and import commands:
+
 **Example**
+
 `auth.json`
 ```
 {
@@ -34,7 +37,9 @@ $ ce export content/default/en-gb/brand
 ```
 ### AuthFile with multiple environments
 File `auth.json` can contain more environment configurations in format visible below. Howebver option `-e` **must** be provided to specify which configuration should be used
+
 **Example**
+
 `auth.json`
 ```
 {
