@@ -1,3 +1,6 @@
+SDK documentation can be found under [https://mateuszluczak.github.io/crex-sdk](JSDoc)
+This Wiki is in-depth guide for using CLI
+
 ## General
 ### Default environment
 When no additional configuration provided/any paramters passed CLI will use `localhost:4502` with credentials `admin`/`admin` as default environment.
