@@ -1,0 +1,91 @@
+SDK documentation can be found under [https://mateuszluczak.github.io/crex-sdk](JSDoc)
+
+This Wiki is an in-depth guide for using command line tool called `ce` which is available when sdk is installed globally
+
+## Installation
+```
+npm install crex -g
+```
+
+## General
+### Default environment
+When no additional configuration provided/any paramters passed CLI will use `localhost:4502` with credentials `admin`/`admin` as default environment.
+### Import/Export from target environment
+Option `-t` can be used to pass environment string
+**Example:**
+```
+$ ce export content/default/en-gb/brand -t admin:admin@localhost:4502
+```
+### AuthFile
+When file named `auth.json` is created in the working directory of the CLI it will be used for the environment configuration in all the export and import commands:
+**Example**
+`auth.json`
+```
+{
+  "user": "admin",
+  "password": "admin",
+  "url": "localhost",
+  "port": 4502
+}
+```
+
+```
+$ ce export content/default/en-gb/brand
+```
+### AuthFile with multiple environments
+File `auth.json` can contain more environment configurations in format visible below. Howebver option `-e` **must** be provided to specify which configuration should be used
+**Example**
+`auth.json`
+```
+{
+  "int": {
+    "user": "admin",
+    "password": "admin",
+    "url": "localhost",
+    "port": 4502
+  },
+  "prod": {
+    "user": "admin",
+    "password": "admin",
+    "url": "localhost",
+    "port": 6502
+  }
+}
+```
+```
+$ ce export content/default/en-gb/brand -e prod
+```
+## Export
+### Basic usage
+Basic export command exports content from the instance and downloads the `.zip` file containing the package
+```
+$ ce export <path_to_content>
+```
+**Example**
+```
+$ ce export content/default/en-gb/brand
+```
+### Extracting
+When option `-x` is provided package will be extracted. By default package is extracted to the current working directory, however this can be changed by passing `path` as a parameter. After extraction `.zip` is deleted.
+```
+$ ce export <path_to_content> -x [path]
+```
+**Example**
+```
+$ ce export content/default/en-gb/brand -x /packages
+```
+### Filtering specific directories
+When package is extracted by default of the encountered paths are overwritten. There is no way of changing that behaviour, however by providing option `-f` we could limit folders that will be extracted from the package. Filters can be comma separated list of directories.
+```
+$ ce export <path_to_content> -x [path] -f <paths>
+```
+**Example**
+```
+$ ce export content/default/en-gb/brand -x /packages -f etc
+```
+## Import
+### Basic usage
+### Compressing
+### Inspecting
+
+
