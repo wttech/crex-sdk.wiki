@@ -1,4 +1,5 @@
 SDK documentation can be found under [https://mateuszluczak.github.io/crex-sdk](JSDoc)
+
 This Wiki is in-depth guide for using CLI
 
 ## General
