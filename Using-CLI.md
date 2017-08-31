@@ -1,6 +1,11 @@
 SDK documentation can be found under [https://mateuszluczak.github.io/crex-sdk](JSDoc)
 
-This Wiki is in-depth guide for using CLI
+This Wiki is an in-depth guide for using command line tool called `ce` which is available when sdk is installed globally
+
+## Installation
+```
+npm install crex -g
+```
 
 ## General
 ### Default environment
