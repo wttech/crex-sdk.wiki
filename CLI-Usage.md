@@ -116,4 +116,13 @@ $ ce import [path_to_zip] -i
 ```
 $ ce import -c etc -i 
 ```
-
+### Activating - `-a`
+When option `-a` is used and there are changes in installed package affected themes will be activated on publish instance.
+Note: this option won't work when option `-i` is provided
+```
+$ ce import [path_to_zip] -a
+```
+**Example**
+```
+$ ce import -c etc -a
+```
