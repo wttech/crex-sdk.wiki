@@ -28,7 +28,8 @@ When file named `auth.json` is created in the working directory of the CLI it wi
   "user": "admin",
   "password": "admin",
   "url": "localhost",
-  "port": 4502
+  "port": 4502 // optional
+  "proxy: "http://18.0.01" // optional
 }
 ```
 
