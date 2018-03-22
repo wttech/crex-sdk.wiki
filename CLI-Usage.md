@@ -65,11 +65,12 @@ $ ce export content/default/en-gb/brand -e prod
 ### Basic usage
 Basic export command exports content from the instance and downloads the `.zip` file containing the package
 ```
-$ ce export <path_to_content>
+$ ce export <paths_to_content>
 ```
 **Example**
 ```
 $ ce export content/default/en-gb/brand
+$ ce export content/default/en-gb/brand,content/default/en-us/brand
 ```
 ### Extracting - `-x`
 When option `-x` is provided package will be extracted. By default package is extracted to the current working directory, however this can be changed by passing `path` as a parameter. After extraction `.zip` is deleted.
