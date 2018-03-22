@@ -108,6 +108,14 @@ $ ce import -c <directories>
 ```
 $ ce import -c content,etc
 ```
+### Omitting - `-o`
+When option `-o` is used with `-c` you can specify list of [globs](https://github.com/isaacs/node-glob) that will be ignored during creating zip.
+
+**Example**
+```
+$ ce import -c etc/designs/zg/basic -o **/.sass-cache/**,**/node_modules/**
+```
+
 ### Inspecting - `-i`
 When option `-i` is used instead of immediately installing package, it will be uploaded in inspect mode, which means no changes will be applied, consider it as a dry run.
 ```
