@@ -141,9 +141,11 @@ $ ce import -c etc -a
 When used with `-c` it allows to bump versions of non-protected themes using semver notations [https://semver.org/](https://semver.org/)
 
 ```
-$ ce import -c etc -b [major/minor/patch]
+$ ce import -c etc -b [version]
 ```
 **Example**
 ```
-$ ce import -c etc -b // Default patch
+$ ce import -c etc -b 2.0.0 // Set version to 2-0-0
+$ ce import -c etc -b major // Update major version
+$ ce import -c etc -b // Update version with default - patch
 ```
