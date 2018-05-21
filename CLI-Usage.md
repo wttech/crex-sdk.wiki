@@ -136,3 +136,14 @@ $ ce import [path_to_zip] -a
 ```
 $ ce import -c etc -a
 ```
+
+### Version bumping - `-b`
+When used with `-c` it allows to bump versions of non-protected themes using semver notations [https://semver.org/](https://semver.org/)
+
+```
+$ ce import -c etc -b [major/minor/patch]
+```
+**Example**
+```
+$ ce import -c etc -b // Default patch
+```
