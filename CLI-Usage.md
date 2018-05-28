@@ -146,6 +146,6 @@ $ ce import -c etc -b [version]
 **Example**
 ```
 $ ce import -c etc -b 2.0.0 // Set version to 2-0-0
-$ ce import -c etc -b major // Update major version
-$ ce import -c etc -b // Update version with default - patch
+$ ce import -c etc -b major // Bump major version
+$ ce import -c etc -b // Bump patch version
 ```
