@@ -126,6 +126,17 @@ $ ce import [path_to_zip] -i
 ```
 $ ce import -c etc -i 
 ```
+
+### Package without import - `-p`
+When option `-p` is used instead of uploading package to a server only the local zip package is created. By default package is named `ce-import.zip` however the name can be specified by combining the command with `-f` parameter and providing the name of the desired file.
+```
+$ ce import [path_to_zip] -p
+```
+**Example**
+```
+$ ce import -c content,etc -p -f package.zip 
+```
+
 ### Activating - `-a`
 When option `-a` is used and there are changes in installed package affected themes will be activated on publish instance.
 Note: this option won't work when option `-i` is provided
